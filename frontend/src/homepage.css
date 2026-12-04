@@ -32,7 +32,7 @@ small { display: block; margin-top: 3px; color: var(--color-ink-muted); font-siz
 .performance-heading p, .lineup-player p, .season-leaders p { color: var(--color-ink-muted); font-size: .75rem; line-height: 1.4; margin: 3px 0 0; }
 .performance-heading > strong { flex-shrink: 0; font-size: 1.3rem; line-height: 1; font-weight: 900; text-align: right; }
 .performance-team { display:flex; align-items:center; gap:4px; }
-.performance-team img { flex:none; object-fit:contain; }
+.performance-team img { vertical-align:middle; margin-inline-end:4px; object-fit:contain; }
 .stat-line { display:grid; grid-auto-flow:column; grid-template-columns:repeat(5,minmax(0,1fr)); grid-auto-columns:minmax(44px, max-content); gap:7px; margin:13px 0 0; overflow-x:auto; white-space:nowrap; }
 @media (max-width:719px) {
   .stat-line { grid-template-columns:repeat(5,calc((100% - 28px) / 5)); }
@@ -73,8 +73,10 @@ small { display: block; margin-top: 3px; color: var(--color-ink-muted); font-siz
 .scoreboard { display:grid; grid-auto-rows:1fr; gap:10px; }
 .scoreboard .match { display:flex; flex-direction:column; min-width:0; color:inherit; text-decoration:none; }
 .scoreboard .match-team { flex:1; }
+.linked-match { position:relative; }
+.linked-match .team-link { position:relative; }
 .scoreboard .match + .match { margin-top:0; }
-.scoreboard a.match:is(:hover,:focus-visible) { border-color:var(--color-brand); background:var(--color-brand-soft); }
+.scoreboard .linked-match:has(.matchup-link:is(:hover,:focus-visible,:active)) { border-color:var(--color-brand); background:var(--color-brand-soft); }
 .insights { display: grid; gap: 18px; }
 .insights article { min-width: 0; padding-left: 12px; border-left: 3px solid var(--color-brand); }
 .insights h3 { margin-bottom: 9px; }

@@ -47,7 +47,7 @@ async function views(selected='summary') {
  const body=code.replace(/^import .*;$/gm,'').replace(/export default /g,'').replace(/export /g,'');
  const Box=({children,title})=>React.createElement('div',null,title&&React.createElement('h2',null,title),children);
  const bindings={React,useState:()=>[selected,()=>{}],useEffect:()=>{},Section:Box,Card:Box,TableCard:Box,
-  TeamLogo:({team})=>React.createElement('img',{'data-team':team.teamId}),PlayerIdentity:({name})=>React.createElement('span',null,name),PlayerSides:Box,
+  TeamLink:({team,children})=>React.createElement('a',{href:`#/teams/${team.teamId}`},children),TeamLogo:({team})=>React.createElement('img',{'data-team':team.teamId}),PlayerIdentity:({name})=>React.createElement('span',null,name),PlayerSides:Box,
   formatCalendarDate,formatCalendarRange,formatPublicationTime:()=>'',comparisonDays,dailyAdvantage,lineupPairs,summaryPairs,projectionDay,projectedAdvantage,projectedFinal,ProjectionSummary:()=>null,PotentialPoints:()=>null,ProjectedLineups:()=>null};
  return new Function(...Object.keys(bindings),`${body};return {Scorecard,DailyComparison,ScoringBreakdown};`)(...Object.values(bindings));
 }

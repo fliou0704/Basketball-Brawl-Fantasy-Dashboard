@@ -73,7 +73,10 @@
 .daily-box-card > .source-note { padding:12px 16px; margin:0; }
 .box-lineup-select { display:flex; align-items:center; flex-wrap:wrap; gap:12px; font-size:.875rem; font-weight:700; margin-bottom:24px; }
 .box-lineup-select select { font:inherit; max-width:100%; padding:10px 12px; background:var(--color-surface); color:var(--color-ink); border:1px solid var(--color-border-strong); border-radius:var(--radius-small); }
-.box-lineup-headings .player-side.home header { flex-direction:row-reverse; text-align:right; }
+.box-lineup-headings .player-side header { flex-direction:column; align-items:flex-start; gap:4px; }
+.box-lineup-headings .player-side.home header { align-items:flex-end; text-align:right; }
+.lineup-team-link { display:flex; align-items:center; gap:8px; }
+.box-lineup-headings .home .lineup-team-link { flex-direction:row-reverse; }
 .box-lineup-group h3 { font-size:.75rem; letter-spacing:.05em; text-transform:uppercase; background:var(--color-surface-muted); padding:12px 8px; border-block:1px solid var(--color-border); margin:20px 0 0; }
 .box-lineup-row { border-bottom:1px solid var(--color-border); }
 .box-lineup-row.has-slot { grid-template-columns:minmax(0,1fr) 2.25rem minmax(0,1fr); gap:4px; }
@@ -99,7 +102,7 @@
   .daily-box-table tr > :first-child { min-width:110px; max-width:110px; }
   .daily-team-name { flex-direction:column; align-items:flex-start; gap:5px; font-size:.75rem; }
   .box-breakdown { padding:16px 10px; }
-  .box-lineup-headings .player-side>header { flex-direction:column; }
+  .lineup-team-link, .box-lineup-headings .home .lineup-team-link { flex-direction:column; align-items:inherit; }
   .box-lineup-headings .player-side.home header { flex-direction:column; align-items:flex-end; }
   .box-player, .box-player.home { flex-direction:column; align-items:stretch; gap:8px; padding:12px 4px; }
   .box-player-copy .player-link-identity { flex-direction:column; align-items:flex-start; gap:6px; }
