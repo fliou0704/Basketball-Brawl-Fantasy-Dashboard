@@ -83,10 +83,10 @@ export default function App() {
       <SeasonLeaders players={page['season-leaders']}/><SeasonHistory data={page.history}/>
     </>:page.current?<HomeSections snapshot={current} live={live} publishedAt={page.publishedAt} daily={daily} weekly={weekly} bracket={bracket} standings={standings} allPlay={allPlay}/>:state.phase==='playoffs'?<>
       <Playoffs bracket={bracket}/><Weekly recap={weekly}/><Daily recap={daily}/>
-      {!page.current && <Scoreboard recap={daily} week={state.week}/>}<Standings data={standings} allPlay={allPlay} linkTeams final/>
+      {!page.current && <Scoreboard recap={daily} season={state.season} week={state.week}/>}<Standings data={standings} allPlay={allPlay} linkTeams final/>
     </>:<>
       {state.weeklyFirst?<><Weekly recap={weekly}/><Daily recap={daily}/></>:<><Daily recap={daily}/><Weekly recap={weekly}/></>}
-      {!page.current && <Scoreboard recap={daily} week={state.week}/>}<Standings data={standings} allPlay={allPlay} linkTeams/>
+      {!page.current && <Scoreboard recap={daily} season={state.season} week={state.week}/>}<Standings data={standings} allPlay={allPlay} linkTeams/>
     </>}
   </PageShell></>;
 }

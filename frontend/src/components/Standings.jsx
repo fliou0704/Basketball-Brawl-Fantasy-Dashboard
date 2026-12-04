@@ -5,9 +5,12 @@ export function TeamLogo({ team, size = 36 }) {
   const fallback = `${base}logos/Default.png`;
   return <img src={team.logo ? `${base}${team.logo}` : fallback} width={size} height={size} alt="" onError={event=>{event.currentTarget.onerror=null;event.currentTarget.src=fallback;}}/>;
 }
+export function TeamLink({ team, className = '', children = team.teamName }) {
+  return <a className={`team-link ${className}`.trim()} href={`${base}#/teams/${team.teamId}`}>{children}</a>;
+}
 export function Team({ team, link = false }) {
   const content=<><TeamLogo team={team}/><span className="team-name">{team.teamName}</span></>;
-  return link?<a className="team team-link" href={`${base}#/teams/${team.teamId}`}>{content}</a>:<span className="team">{content}</span>;
+  return link?<TeamLink team={team} className="team">{content}</TeamLink>:<span className="team">{content}</span>;
 }
 export function allPlayRecord(team) {
   if(!team)return '—';
