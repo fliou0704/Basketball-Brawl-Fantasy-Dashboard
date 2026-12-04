@@ -38,8 +38,7 @@ function LineupPlayer({player,home}) {
   if(!player)return <div className="box-player box-empty">—</div>;
   return <div className={`box-player ${home?'home':'away'}`} data-player-id={player.playerId}>
     <div className="box-player-copy">
-      <PlayerIdentity playerId={player.playerId} name={player.name} showHeadshot size={32}/>
-      {player.nbaTeam&&<small>{player.nbaTeam}</small>}
+      <PlayerIdentity playerId={player.playerId} name={player.name} subtitle={player.nbaTeam} showHeadshot size={28}/>
     </div>
     <strong className={`box-player-points${player.eligible?'':' reserve-points'}`}>{fmt(player.eligible?player.points:player.gamePoints)}<small>FPTS</small></strong>
   </div>;
