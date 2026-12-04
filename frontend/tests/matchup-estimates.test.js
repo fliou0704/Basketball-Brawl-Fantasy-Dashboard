@@ -18,7 +18,8 @@ test('scorecard estimates remain explicitly conditional and completed results ha
  const {ProjectionSummary}=await components();
  const detail={remaining:[{projection:{remaining:25,reason:'Unknown health'}},{projection:{remaining:30}}]};
  const html=renderToStaticMarkup(React.createElement(ProjectionSummary,{detail,match:{status:'current',actualScores:[100,200],teams}}));
- assert.match(html,/125/);assert.match(html,/230/);assert.match(html,/Optimal-lineup estimates/);assert.match(html,/not manager-selected/);
+ assert.match(html,/<details class="matchup-estimates"><summary class="estimate-label">Optimal-lineup estimates<\/summary>/);
+ assert.match(html,/125/);assert.match(html,/230/);assert.match(html,/not manager-selected/);
  assert.equal(renderToStaticMarkup(React.createElement(ProjectionSummary,{detail,match:{status:'final',teams}})),'');
 });
 test('individual forecasts retain projected bench/IR, small samples, and missing means',async()=>{

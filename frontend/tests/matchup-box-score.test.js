@@ -47,7 +47,7 @@ async function views(selected='summary') {
  const body=code.replace(/^import .*;$/gm,'').replace(/export default /g,'').replace(/export /g,'');
  const Box=({children,title})=>React.createElement('div',null,title&&React.createElement('h2',null,title),children);
  const bindings={React,useState:()=>[selected,()=>{}],useEffect:()=>{},Section:Box,Card:Box,TableCard:Box,
-  TeamLogo:({team})=>React.createElement('img',{'data-team':team.teamId}),PlayerIdentity:({name})=>React.createElement('span',null,name),PlayerSides:Box,
+  TeamLink:({team,children})=>React.createElement('a',{href:`#/teams/${team.teamId}`},children),TeamLogo:({team})=>React.createElement('img',{'data-team':team.teamId}),PlayerIdentity:({name})=>React.createElement('span',null,name),PlayerSides:Box,
   formatCalendarDate,formatCalendarRange,formatPublicationTime:()=>'',comparisonDays,dailyAdvantage,lineupPairs,summaryPairs,projectionDay,projectedAdvantage,projectedFinal,ProjectionSummary:()=>null,PotentialPoints:()=>null,ProjectedLineups:()=>null};
  return new Function(...Object.keys(bindings),`${body};return {Scorecard,DailyComparison,ScoringBreakdown};`)(...Object.values(bindings));
 }
@@ -63,7 +63,7 @@ test('date breakdown labels incomplete lineups and never credits bench fantasy p
  const {ScoringBreakdown}=await views('2026-10-26');
  const detail={lineupSlots:['PG'],calendarDays:[{period:1,date:'2026-10-26'}],days:[{period:1,date:'2026-10-26',lineup:[{teamId:2,playerId:3,name:'Recorded bench',slot:'BE',points:0,gamePoints:99,eligible:false}]}]};
  const markup=renderToStaticMarkup(React.createElement(ScoringBreakdown,{detail,teams}));
- assert.match(markup,/Complete daily lineup unavailable/);assert.match(markup,/99 game FPTS excluded/);assert.match(markup,/0 recorded FPTS/);
+ assert.match(markup,/Complete daily lineup unavailable/);assert.match(markup,/reserve-points">99<small>FPTS/);assert.match(markup,/0 recorded FPTS/);
  assert.doesNotMatch(markup,/99 recorded FPTS/);
 });
 
@@ -78,8 +78,8 @@ test('summary independently ranks credited FPTS with stable player-ID ties and r
 test('daily order uses recorded slots, duplicates and BE/IR, independent of eligibility and FPTS',()=>{
  const rows=[{teamId:2,playerId:6,slot:'UT',positions:['PG'],points:400,eligible:true},{teamId:2,playerId:4,slot:'PG',positions:['C'],points:1,eligible:true},{teamId:2,playerId:3,slot:'UT',points:10,eligible:true},{teamId:1,playerId:5,slot:'PG',points:100,eligible:true},{teamId:2,playerId:10,slot:'IR',points:0,eligible:false},{teamId:2,playerId:9,slot:'BE',points:0,eligible:false}];
  const pairs=lineupPairs(rows,teams,['PG','SG','C','UT','UT']);
- assert.deepEqual(pairs.map(p=>p.label),['PG','UT','UT']);
- assert.deepEqual(pairs.map(p=>p.players[0].playerId),[4,3,6]);
+ assert.deepEqual(pairs.map(p=>p.label),['PG','SG','C','UT','UT']);
+ assert.deepEqual(pairs.map(p=>p.players[0]?.playerId),[4,undefined,undefined,3,6]);
  assert.equal(pairs[0].players[1].playerId,5);
  assert.deepEqual(lineupPairs(rows,teams,['PG','UT'],true).map(p=>p.label),['BE','IR']);
 });
@@ -89,6 +89,7 @@ test('Summary markup ranks total contributions instead of lineup positions',asyn
  const html=renderToStaticMarkup(React.createElement(ScoringBreakdown,{detail,teams}));
  assert.ok(html.indexOf('High UT')<html.indexOf('Low PG'));
  assert.match(html,/101 recorded FPTS/);
+ assert.doesNotMatch(html,/box-lineup-slot|Summary ranks|Slots:|current profile/);
 });
 
 test('projected finals use away/home-indexed actual plus remaining; future actual stays unscored',()=>{
