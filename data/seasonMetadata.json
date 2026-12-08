@@ -23734,7 +23734,7 @@
           "start": "2026-12-08T00:00:00+00:00",
           "statsOfficial": true,
           "status": "completed",
-          "statusVerifiedAt": "2026-12-08T04:24:03.785650+00:00",
+          "statusVerifiedAt": "2026-12-08T18:26:10.167733+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -23750,7 +23750,7 @@
           "start": "2026-12-08T00:30:00+00:00",
           "statsOfficial": true,
           "status": "completed",
-          "statusVerifiedAt": "2026-12-08T04:24:03.785650+00:00",
+          "statusVerifiedAt": "2026-12-08T18:26:10.167733+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -23766,7 +23766,7 @@
           "start": "2026-12-08T01:00:00+00:00",
           "statsOfficial": true,
           "status": "completed",
-          "statusVerifiedAt": "2026-12-08T04:24:03.785650+00:00",
+          "statusVerifiedAt": "2026-12-08T18:26:10.167733+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -23782,7 +23782,7 @@
           "start": "2026-12-08T01:00:00+00:00",
           "statsOfficial": true,
           "status": "completed",
-          "statusVerifiedAt": "2026-12-08T04:24:03.785650+00:00",
+          "statusVerifiedAt": "2026-12-08T18:26:10.167733+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -23798,6 +23798,7 @@
           "start": "2026-12-09T00:00:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
+          "statusVerifiedAt": "2026-12-08T18:26:10.167733+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -23813,6 +23814,7 @@
           "start": "2026-12-09T02:30:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
+          "statusVerifiedAt": "2026-12-08T18:26:10.167733+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -37154,7 +37156,7 @@
       "schemaVersion": 2,
       "season": 2027,
       "source": "ESPN proTeamSchedules_wl + NBA scoreboards",
-      "statusAt": "2026-12-08T04:24:03.785650+00:00",
+      "statusAt": "2026-12-08T18:26:10.167733+00:00",
       "teams": [
         {
           "abbrev": "ATL",
@@ -52089,7 +52091,7 @@
     },
     {
       "benchSlots": 5,
-      "calendarThrough": "2026-12-07",
+      "calendarThrough": "2026-12-08",
       "dateAnchor": "2026-10-19",
       "fantasyCalendar": {
         "context": {
@@ -54039,7 +54041,7 @@
                 "45": 150.0,
                 "46": 105.0,
                 "47": 0.0,
-                "48": 316.0
+                "48": 315.0
               },
               "teamId": 2
             },
@@ -54153,13 +54155,15 @@
           "sides": [
             {
               "pointsByPeriod": {
-                "49": 35.0
+                "49": 35.0,
+                "50": 0.0
               },
               "teamId": 10
             },
             {
               "pointsByPeriod": {
-                "49": 60.0
+                "49": 60.0,
+                "50": 0.0
               },
               "teamId": 2
             }
@@ -54171,13 +54175,15 @@
           "sides": [
             {
               "pointsByPeriod": {
-                "49": 85.0
+                "49": 85.0,
+                "50": 0.0
               },
               "teamId": 5
             },
             {
               "pointsByPeriod": {
-                "49": 68.0
+                "49": 68.0,
+                "50": 0.0
               },
               "teamId": 7
             }
@@ -54189,13 +54195,15 @@
           "sides": [
             {
               "pointsByPeriod": {
-                "49": 70.0
+                "49": 70.0,
+                "50": 0.0
               },
               "teamId": 16
             },
             {
               "pointsByPeriod": {
-                "49": 94.0
+                "49": 94.0,
+                "50": 0.0
               },
               "teamId": 1
             }
@@ -54207,13 +54215,15 @@
           "sides": [
             {
               "pointsByPeriod": {
-                "49": 48.0
+                "49": 48.0,
+                "50": 0.0
               },
               "teamId": 8
             },
             {
               "pointsByPeriod": {
-                "49": 44.0
+                "49": 44.0,
+                "50": 0.0
               },
               "teamId": 13
             }
@@ -54225,13 +54235,15 @@
           "sides": [
             {
               "pointsByPeriod": {
-                "49": 61.0
+                "49": 61.0,
+                "50": 0.0
               },
               "teamId": 12
             },
             {
               "pointsByPeriod": {
-                "49": 67.0
+                "49": 67.0,
+                "50": 0.0
               },
               "teamId": 17
             }
@@ -55209,9 +55221,9 @@
           "week": 7
         },
         {
-          "end": "2026-12-07",
+          "end": "2026-12-08",
           "firstPeriod": 49,
-          "lastPeriod": 49,
+          "lastPeriod": 50,
           "start": "2026-12-07",
           "week": 8
         }
