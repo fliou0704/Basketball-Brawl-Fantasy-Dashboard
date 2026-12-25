@@ -25459,7 +25459,7 @@
         {
           "away": 24,
           "date": "2026-12-25",
-          "hasStarted": false,
+          "hasStarted": true,
           "home": 18,
           "id": 401909097,
           "period": 67,
@@ -25467,8 +25467,8 @@
           "season": 2027,
           "start": "2026-12-25T17:00:00+00:00",
           "statsOfficial": false,
-          "status": "scheduled",
-          "statusVerifiedAt": "2026-12-25T10:32:27.045738+00:00",
+          "status": "in-progress",
+          "statusVerifiedAt": "2026-12-25T18:43:22.664814+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25484,7 +25484,7 @@
           "start": "2026-12-25T19:30:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
-          "statusVerifiedAt": "2026-12-25T10:32:27.045738+00:00",
+          "statusVerifiedAt": "2026-12-25T18:43:22.664814+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25500,7 +25500,7 @@
           "start": "2026-12-25T22:00:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
-          "statusVerifiedAt": "2026-12-25T10:32:27.045738+00:00",
+          "statusVerifiedAt": "2026-12-25T18:43:22.664814+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25516,7 +25516,7 @@
           "start": "2026-12-26T01:00:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
-          "statusVerifiedAt": "2026-12-25T10:32:27.045738+00:00",
+          "statusVerifiedAt": "2026-12-25T18:43:22.664814+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25532,7 +25532,7 @@
           "start": "2026-12-26T03:30:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
-          "statusVerifiedAt": "2026-12-25T10:32:27.045738+00:00",
+          "statusVerifiedAt": "2026-12-25T18:43:22.664814+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -37149,7 +37149,7 @@
       "schemaVersion": 2,
       "season": 2027,
       "source": "ESPN proTeamSchedules_wl + NBA scoreboards",
-      "statusAt": "2026-12-25T10:32:27.045738+00:00",
+      "statusAt": "2026-12-25T18:43:22.664814+00:00",
       "teams": [
         {
           "abbrev": "ATL",
@@ -54452,7 +54452,7 @@
                 "64": 94.0,
                 "65": 414.0,
                 "66": 0.0,
-                "67": 0.0
+                "67": 63.0
               },
               "teamId": 1
             },
@@ -54462,7 +54462,7 @@
                 "64": 69.0,
                 "65": 337.0,
                 "66": 0.0,
-                "67": 0.0
+                "67": 12.0
               },
               "teamId": 5
             }
@@ -54488,7 +54488,7 @@
                 "64": 42.0,
                 "65": 276.0,
                 "66": 0.0,
-                "67": 0.0
+                "67": 13.0
               },
               "teamId": 7
             }
@@ -54540,7 +54540,7 @@
                 "64": 57.0,
                 "65": 415.0,
                 "66": 0.0,
-                "67": 0.0
+                "67": 29.0
               },
               "teamId": 2
             }
@@ -54556,7 +54556,7 @@
                 "64": 83.0,
                 "65": 314.0,
                 "66": 0.0,
-                "67": 0.0
+                "67": 59.0
               },
               "teamId": 12
             },
