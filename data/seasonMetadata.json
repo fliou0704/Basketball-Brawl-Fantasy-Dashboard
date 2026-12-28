@@ -25671,7 +25671,7 @@
           "start": "2026-12-27T20:30:00+00:00",
           "statsOfficial": false,
           "status": "completed",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25686,8 +25686,8 @@
           "season": 2027,
           "start": "2026-12-27T23:00:00+00:00",
           "statsOfficial": false,
-          "status": "in-progress",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25702,8 +25702,8 @@
           "season": 2027,
           "start": "2026-12-27T23:00:00+00:00",
           "statsOfficial": false,
-          "status": "in-progress",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25718,8 +25718,8 @@
           "season": 2027,
           "start": "2026-12-27T23:00:00+00:00",
           "statsOfficial": false,
-          "status": "in-progress",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25734,8 +25734,8 @@
           "season": 2027,
           "start": "2026-12-27T23:00:00+00:00",
           "statsOfficial": false,
-          "status": "in-progress",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25750,8 +25750,8 @@
           "season": 2027,
           "start": "2026-12-27T23:00:00+00:00",
           "statsOfficial": false,
-          "status": "in-progress",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25766,8 +25766,8 @@
           "season": 2027,
           "start": "2026-12-28T00:00:00+00:00",
           "statsOfficial": false,
-          "status": "in-progress",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25782,15 +25782,15 @@
           "season": 2027,
           "start": "2026-12-28T00:00:00+00:00",
           "statsOfficial": false,
-          "status": "in-progress",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
         {
           "away": 11,
           "date": "2026-12-27",
-          "hasStarted": false,
+          "hasStarted": true,
           "home": 7,
           "id": 401910203,
           "period": 69,
@@ -25798,15 +25798,15 @@
           "season": 2027,
           "start": "2026-12-28T01:00:00+00:00",
           "statsOfficial": false,
-          "status": "scheduled",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
         {
           "away": 16,
           "date": "2026-12-27",
-          "hasStarted": false,
+          "hasStarted": true,
           "home": 9,
           "id": 401910204,
           "period": 69,
@@ -25814,15 +25814,15 @@
           "season": 2027,
           "start": "2026-12-28T01:30:00+00:00",
           "statsOfficial": false,
-          "status": "scheduled",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
         {
           "away": 20,
           "date": "2026-12-27",
-          "hasStarted": false,
+          "hasStarted": true,
           "home": 12,
           "id": 401910205,
           "period": 69,
@@ -25830,15 +25830,15 @@
           "season": 2027,
           "start": "2026-12-28T02:00:00+00:00",
           "statsOfficial": false,
-          "status": "scheduled",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
         {
           "away": 29,
           "date": "2026-12-27",
-          "hasStarted": false,
+          "hasStarted": true,
           "home": 13,
           "id": 401910206,
           "period": 69,
@@ -25846,8 +25846,8 @@
           "season": 2027,
           "start": "2026-12-28T02:00:00+00:00",
           "statsOfficial": false,
-          "status": "scheduled",
-          "statusVerifiedAt": "2026-12-28T01:05:49.150109+00:00",
+          "status": "completed",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25863,6 +25863,7 @@
           "start": "2026-12-29T00:30:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25878,6 +25879,7 @@
           "start": "2026-12-29T01:00:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25893,6 +25895,7 @@
           "start": "2026-12-29T02:00:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -25908,6 +25911,7 @@
           "start": "2026-12-29T03:30:00+00:00",
           "statsOfficial": false,
           "status": "scheduled",
+          "statusVerifiedAt": "2026-12-28T11:30:29.877490+00:00",
           "timeTBD": false,
           "validForLocking": true
         },
@@ -37164,7 +37168,7 @@
       "schemaVersion": 2,
       "season": 2027,
       "source": "ESPN proTeamSchedules_wl + NBA scoreboards",
-      "statusAt": "2026-12-28T01:05:49.150109+00:00",
+      "statusAt": "2026-12-28T11:30:29.877490+00:00",
       "teams": [
         {
           "abbrev": "ATL",
@@ -52099,7 +52103,7 @@
     },
     {
       "benchSlots": 5,
-      "calendarThrough": "2026-12-27",
+      "calendarThrough": "2026-12-28",
       "dateAnchor": "2026-10-19",
       "fantasyCalendar": {
         "context": {
@@ -54468,8 +54472,8 @@
                 "65": 414.0,
                 "66": 0.0,
                 "67": 265.0,
-                "68": 256.0,
-                "69": 165.0
+                "68": 257.0,
+                "69": 392.0
               },
               "teamId": 1
             },
@@ -54481,7 +54485,7 @@
                 "66": 0.0,
                 "67": 269.0,
                 "68": 129.0,
-                "69": 80.0
+                "69": 180.0
               },
               "teamId": 5
             }
@@ -54499,7 +54503,7 @@
                 "66": 0.0,
                 "67": 85.0,
                 "68": 109.0,
-                "69": 88.0
+                "69": 165.0
               },
               "teamId": 13
             },
@@ -54510,8 +54514,8 @@
                 "65": 280.0,
                 "66": 0.0,
                 "67": 180.0,
-                "68": 216.0,
-                "69": 121.0
+                "68": 215.0,
+                "69": 252.0
               },
               "teamId": 7
             }
@@ -54529,7 +54533,7 @@
                 "66": 0.0,
                 "67": 42.0,
                 "68": 136.0,
-                "69": 77.0
+                "69": 92.0
               },
               "teamId": 10
             },
@@ -54541,7 +54545,7 @@
                 "66": 0.0,
                 "67": 90.0,
                 "68": 91.0,
-                "69": 105.0
+                "69": 228.0
               },
               "teamId": 16
             }
@@ -54559,7 +54563,7 @@
                 "66": 0.0,
                 "67": 85.0,
                 "68": 120.0,
-                "69": 112.0
+                "69": 166.0
               },
               "teamId": 17
             },
@@ -54571,7 +54575,7 @@
                 "66": 0.0,
                 "67": 148.0,
                 "68": 176.0,
-                "69": 252.0
+                "69": 437.0
               },
               "teamId": 2
             }
@@ -54589,7 +54593,7 @@
                 "66": 0.0,
                 "67": 187.0,
                 "68": 239.0,
-                "69": 176.0
+                "69": 268.0
               },
               "teamId": 12
             },
@@ -54601,7 +54605,7 @@
                 "66": 0.0,
                 "67": 70.0,
                 "68": 440.0,
-                "69": 117.0
+                "69": 305.0
               },
               "teamId": 8
             }
@@ -54612,11 +54616,15 @@
           "id": 51,
           "sides": [
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 13
             },
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 16
             }
           ],
@@ -54626,11 +54634,15 @@
           "id": 52,
           "sides": [
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 1
             },
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 17
             }
           ],
@@ -54640,11 +54652,15 @@
           "id": 53,
           "sides": [
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 8
             },
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 5
             }
           ],
@@ -54654,11 +54670,15 @@
           "id": 54,
           "sides": [
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 7
             },
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 2
             }
           ],
@@ -54668,11 +54688,15 @@
           "id": 55,
           "sides": [
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 12
             },
             {
-              "pointsByPeriod": {},
+              "pointsByPeriod": {
+                "70": 0.0
+              },
               "teamId": 10
             }
           ],
@@ -55458,6 +55482,13 @@
           "lastPeriod": 69,
           "start": "2026-12-21",
           "week": 10
+        },
+        {
+          "end": "2026-12-28",
+          "firstPeriod": 70,
+          "lastPeriod": 70,
+          "start": "2026-12-28",
+          "week": 11
         }
       ]
     }
